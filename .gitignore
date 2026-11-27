@@ -1,0 +1,7 @@
+build/
+models/
+*.o
+*.bin
+*.dylib
+__pycache__/
+.DS_Store
